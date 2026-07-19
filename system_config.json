@@ -1,0 +1,11 @@
+{
+    "min_withdraw": 50,
+    "max_withdraw": 10000,
+    "payment_methods": {
+        "BKASH": true,
+        "NAGAD": true,
+        "ROCKET": true,
+        "BINANCE": true
+    },
+    "otp_rate": 0.2
+}

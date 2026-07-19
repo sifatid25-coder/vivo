@@ -1,0 +1,8 @@
+{
+    "enabled": false,
+    "service": "facebook",
+    "range": "",
+    "interval": 120,
+    "running": true,
+    "otp_digits": 6
+}
